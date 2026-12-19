@@ -1,6 +1,6 @@
 {% set python_min = "3.11" %}
 {% set name = "pyramids" %}
-{% set version = "0.89.0" %}
+{% set version = "0.90.0" %}
 
 
 
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/serapeum-org/pyramids-core/archive/{{ version }}.tar.gz
-  sha256: 49a842ac261648e971a7803108fac78d5a83f352e9f6d9d2c5ca78575323ae55
+  sha256: 81a11d25d5bc339eca0896729c7d0bdc36b3477f959607e9203c72231c33fea3
 
 build:
   number: 0
