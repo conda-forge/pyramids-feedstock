@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/serapeum-org/pyramids-core/archive/{{ version }}.tar.gz
-  sha256: 81a11d25d5bc339eca0896729c7d0bdc36b3477f959607e9203c72231c33fea3
+  sha256: b30440971855107812900cbecc19c42b796e360e51102fee5be459130ccf9790
 
 build:
   number: 0
